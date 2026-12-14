@@ -1,0 +1,11 @@
+id,name,color,score,level,active
+1,Nova,violet,94.79,26,True
+2,Pickle,red,82.13,7,False
+3,Comet,lime,5.8,33,True
+4,Biscuit,red,8.59,27,True
+5,Zephyr,teal,9.07,28,True
+6,Mango,lime,12.38,15,True
+7,Pixel,lime,58.55,4,True
+8,Waffles,red,55.67,9,False
+9,Orbit,amber,14.43,8,False
+10,Juniper,lime,81.61,12,True

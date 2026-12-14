@@ -1,0 +1,86 @@
+{
+  "dataset": "random_stuff",
+  "count": 10,
+  "items": [
+    {
+      "id": 1,
+      "name": "Nova",
+      "color": "violet",
+      "score": 94.79,
+      "level": 26,
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Pickle",
+      "color": "red",
+      "score": 82.13,
+      "level": 7,
+      "active": false
+    },
+    {
+      "id": 3,
+      "name": "Comet",
+      "color": "lime",
+      "score": 5.8,
+      "level": 33,
+      "active": true
+    },
+    {
+      "id": 4,
+      "name": "Biscuit",
+      "color": "red",
+      "score": 8.59,
+      "level": 27,
+      "active": true
+    },
+    {
+      "id": 5,
+      "name": "Zephyr",
+      "color": "teal",
+      "score": 9.07,
+      "level": 28,
+      "active": true
+    },
+    {
+      "id": 6,
+      "name": "Mango",
+      "color": "lime",
+      "score": 12.38,
+      "level": 15,
+      "active": true
+    },
+    {
+      "id": 7,
+      "name": "Pixel",
+      "color": "lime",
+      "score": 58.55,
+      "level": 4,
+      "active": true
+    },
+    {
+      "id": 8,
+      "name": "Waffles",
+      "color": "red",
+      "score": 55.67,
+      "level": 9,
+      "active": false
+    },
+    {
+      "id": 9,
+      "name": "Orbit",
+      "color": "amber",
+      "score": 14.43,
+      "level": 8,
+      "active": false
+    },
+    {
+      "id": 10,
+      "name": "Juniper",
+      "color": "lime",
+      "score": 81.61,
+      "level": 12,
+      "active": true
+    }
+  ]
+}
